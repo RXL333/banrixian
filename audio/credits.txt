@@ -1,0 +1,18 @@
+半日闲 · 环境录音
+Audio files from Blanket, unmodified Ogg recordings.
+https://github.com/rafaelmardojai/blanket/blob/0555c2f8df2c3e250279703e79cecf9c349fd7db/SOUNDS_LICENSING.md
+
+train.ogg — Train by SDLx, CC BY 3.0
+https://freesound.org/people/SDLx/sounds/259988/
+waves.ogg — Waves by Luftrum, edited by Porrumentzio, CC BY
+https://freesound.org/people/Luftrum/sounds/48412/
+rain.ogg — Rain by alex36917, edited by Porrumentzio, CC BY
+https://freesound.org/people/alex36917/sounds/524605/
+birds.ogg — Birds by kvgarlic, edited by Porrumentzio, CC0
+https://freesound.org/people/kvgarlic/sounds/156826/
+wind.ogg — Wind by felix.blume, edited by Porrumentzio, CC0
+https://freesound.org/people/felix.blume/sounds/217506/
+
+https://creativecommons.org/licenses/by/3.0/
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/publicdomain/zero/1.0/
